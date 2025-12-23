@@ -17,7 +17,7 @@ Review the code in `src/processor.ts` and identify any issues, bugs, or areas fo
 
 ## Deliverable
 
-Create a file called `REVIEW.md` in the root directory with your findings. For each issue you identify:
+Document your findings and email them to **hiring@crucibl.ai**. For each issue you identify:
 
 1. **Describe the issue** - What's wrong?
 2. **Explain the impact** - Why does it matter?
@@ -39,7 +39,7 @@ Example format:
 
 ## Submission
 
-Please submit your `REVIEW.md` file along with any other comments or questions you have about the code.
+Please email your findings to **hiring@crucibl.ai** along with any other comments or questions you have about the code.
 
 ---
 
