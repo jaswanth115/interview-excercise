@@ -1,0 +1,17 @@
+{
+  "name": "data-processor-review",
+  "version": "1.0.0",
+  "description": "Code review exercise for founding engineer role",
+  "main": "src/processor.ts",
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "test": "echo \"No tests provided - this is a code review exercise\""
+  },
+  "dependencies": {
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
